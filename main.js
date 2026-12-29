@@ -1,3 +1,7 @@
+if (location.pathname.endsWith('.html')) {
+ const cleanPath = location.pathname.replace(/(?:index)?\.html$/, '');
+ history.replaceState(history.state, '', cleanPath + location.search + location.hash);
+}
 const menu=document.querySelector('button'), header=document.querySelector('header');
 function toggle(open){
  document.body.classList.toggle('open',open);
