@@ -20,12 +20,13 @@ footer a svg{width:1.25em;height:1.25em;transition:transform .18s}
 footer a:is(:hover,:focus-visible){color:var(--blue)}
 footer a:is(:hover,:focus-visible) svg{transform:scale(1.08)}
 button{display:none}
-.home{text-align:center;color:var(--blue);padding:13.8vw 0 5vw}
+.home{flex:1;display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;row-gap:clamp(32px,7vh,84px);text-align:center;color:var(--blue);padding:24px 0 calc(24px + 5vh)}
+.home>p:first-child{align-self:end}
 p,h1,h2{margin:0;font:inherit}
 .home strong{display:block;margin-top:12px}
-.projects{display:flex;justify-content:center;align-items:center;margin:12.1vw auto 0}
+.projects{display:flex;justify-content:center;align-items:center;margin:0 auto}
 .projects a{display:grid;place-items:center;width:10vw;height:7.7vw}
-.home .hint{margin-top:1.4vw;color:#8a8a8a;font-size:clamp(12px,.95vw,14px)}
+.home .hint{align-self:start;color:#8a8a8a;font-size:clamp(12px,.95vw,14px)}
 .projects span{display:block;background:url(media/icons-768.webp) var(--x) var(--y)/300% 200% no-repeat;background-image:image-set(url(media/icons-384.webp) 1x,url(media/icons-768.webp) 2x,url(media/icons-1152.webp) 3x);width:var(--scale);aspect-ratio:1;transition:transform .25s}
 .projects a:is(:hover,:focus-visible) span{transform:scale(1.15) translateY(-2px)}
 .work,.bio{margin:0 auto;padding:4.15vw 0 6vw;width:min(61.1vw,1080px)}
@@ -64,10 +65,9 @@ video{background:black}
  .open nav{visibility:visible;opacity:1;transition:opacity .25s}
  .open button:before{transform:translateY(5.5px) rotate(45deg) scaleX(.8)}
  .open button:after{transform:translateY(-5.5px) rotate(-45deg) scaleX(.8)}
- .home{padding:18.5vw 6vw 12vw}
- .projects{display:grid;grid-template-columns:repeat(2,33vw);margin-top:20vw}
+ .home{padding:24px 6vw calc(24px + 5vh);row-gap:clamp(28px,5vh,56px)}
+ .projects{display:grid;grid-template-columns:repeat(2,33vw)}
  .projects a{width:33vw;height:24.6vw}
- .home .hint{margin-top:5vw}
  .work,.bio{width:88vw;padding:7.2vw 0 12vw}
  .intro,.note,.bio{font-size:calc(16px + .273vw);width:88vw}
  .work>*+*,.work .note{margin-block:9vw}
