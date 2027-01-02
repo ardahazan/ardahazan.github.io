@@ -95,3 +95,5 @@ img.package{
  mask:url(media/paket-alpha.webp) center/99% 98% no-repeat;
  max-height:none;
 }
+.bio>p.cv{margin-top:2em}
+.cv a{color:var(--blue);font-weight:700;border-bottom:2px solid;padding-bottom:2px}
